@@ -1,3 +1,5 @@
 # Memetic-Ecology
 
+Memetic Ecology is an open research project exploring how ideas behave like living systems. It introduces a practical framework and taxonomy for understanding how memeplexes replicate, spread, and influence human behavior — including parasitic, invasive, commensal, and mutualistic forms. The project describes two key regulatory systems: the Memetic Immune System (taboo-based, pre-cognitive behavior suppression) and the Collective Intelligence System (shared verification and error correction). Drawing from anthropology, cognitive science, systems theory, and information warfare, this work provides tools for recognizing harmful meme dynamics, analyzing misinformation, and understanding how cultures evolve. The manuscript and supporting materials are released under Creative Commons Attribution (CC BY 4.0) and may be freely used or adapted with attribution.
+
 [Memetic_Ecology_Reformatted_Final.docx](https://github.com/user-attachments/files/23222812/Memetic_Ecology_Reformatted_Final.docx)
